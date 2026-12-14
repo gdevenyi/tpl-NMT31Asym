@@ -1,0 +1,22 @@
+{
+  "Name": "Subcortical Atlas of the Rhesus Macaque (SARM)",
+  "License": "CC0-1.0",
+  "Description": "Six-level hierarchy of the subcortical regions of the rhesus macaque, based on regions defined by Paxinos et al., drawn on an ex vivo MRI template, warped to NMT v2 and refined by hand.",
+  "Authors": [
+    "Hartig R",
+    "Glen D",
+    "Jung B",
+    "Logothetis NK",
+    "Paxinos G",
+    "Garza-Villarreal EA",
+    "Messinger A",
+    "Evrard HC"
+  ],
+  "Curators": [
+    "Devenyi GA"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuroimage.2021.117996",
+    "https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/nonhuman/macaque_tempatl/atlas_sarm.html"
+  ]
+}

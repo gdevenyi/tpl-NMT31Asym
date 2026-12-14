@@ -1,0 +1,24 @@
+{
+  "Name": "D99 digital atlas of the macaque brain",
+  "License": "LicenseRef-D99",
+  "Description": "The D99 atlas (Reveley et al., 2017), version 1.2a, warped to the asymmetric NMT v2.0, with its cortical regions masked by the template's cortical gray matter and dilated within it (Jung et al., 2021).",
+  "Authors": [
+    "Reveley C",
+    "Gruslys A",
+    "Ye FQ",
+    "Glen D",
+    "Samaha J",
+    "Russ BE",
+    "Saad Z",
+    "Seth AK",
+    "Leopold DA",
+    "Saleem KS"
+  ],
+  "Curators": [
+    "Devenyi GA"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1093/cercor/bhw248",
+    "https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/nonhuman/macaque_tempatl/template_nmtv2.html"
+  ]
+}

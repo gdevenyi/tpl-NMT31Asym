@@ -1,0 +1,8 @@
+{
+  "first_level": {
+    "Description": "The broadest level of the atlas hierarchy (1, broadest, to 6, finest) at which the region is a label."
+  },
+  "last_level": {
+    "Description": "The finest level of the atlas hierarchy (1, broadest, to 6, finest) at which the region is a label; at finer levels it is divided."
+  }
+}

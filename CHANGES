@@ -1,0 +1,9 @@
+2.0.0 2026-12-14
+  - Initial TemplateFlow 2.0 curation of NMT v2.0 asymmetric (`tpl-NMT31Asym`) from AFNI
+    `NMT_v2.0_asym.tgz` (directory version 21, SHA-256
+    `07252ae481b39a0f2785a05198b17381f7b45f0f46220dc6ff6a87878429dd9a`).
+  - Added full-head (`res-1`, 0.25 mm) and brain-focused (`res-2`, 0.5 mm) T1w templates,
+    skull-stripped T1w, brain/GM/cerebellum/ventricles/hemisphere masks, 5-class tissue
+    segmentation (`int16`), 12 CIVET-Macaque cortical surfaces, and CHARM, SARM, and D99 atlases.
+  - Filtered CHARM scales 3-6 tables to remove 12 unreferenced hippocampal rows and added
+    resolution-specific `res-2` lookup tables for SARM scales 3-6 and D99.

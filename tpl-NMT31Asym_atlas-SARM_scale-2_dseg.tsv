@@ -1,0 +1,16 @@
+index	name	abbreviation	first_level	last_level
+2	lateral_and_ventral_pallium	LVPal	2	2
+10	medial_pallium	MPal	2	2
+16	amygdala	Amy	2	2
+42	basal_ganglia	BG	2	2
+61	diagonal_subpallium	DSP	2	3
+69	preoptic_complex	POC	2	3
+75	hypothalamus	Hy	2	2
+103	prethalamus	PreThal	2	2
+105	thalamus	Thal	2	2
+153	epithalamus	EpiThal	2	3
+156	pretectum	PrT	2	4
+163	midbrain	Mid	2	2
+205	pons	Pons	2	2
+241	cerebellum	Cb	2	2
+280	medulla	Med	2	2

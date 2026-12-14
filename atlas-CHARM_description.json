@@ -1,0 +1,22 @@
+{
+  "Name": "Cortical Hierarchy Atlas of the Rhesus Macaque (CHARM)",
+  "License": "CC0-1.0",
+  "Description": "Six-level anatomical parcellation of the macaque cerebral cortex, each level finer than the one before: the broadest has the four cortical lobes, and the finest is based on the D99 atlas.",
+  "Authors": [
+    "Jung B",
+    "Taylor PA",
+    "Seidlitz J",
+    "Sponheim C",
+    "Perkins P",
+    "Ungerleider LG",
+    "Glen D",
+    "Messinger A"
+  ],
+  "Curators": [
+    "Devenyi GA"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuroimage.2021.117997",
+    "https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/nonhuman/macaque_tempatl/atlas_charm.html"
+  ]
+}
